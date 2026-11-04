@@ -2,41 +2,42 @@
 layout: default
 ---
 
+<h1 class="page-heading">Hi! I'm Ced.</h1>
+<p>
+  I'm a software engineer who enjoys free software and making things work.
+  This is where I share what I build and what I learn.
+  <a href="/about/">More about me</a>.
+</p>
+
 <div class="home">
   <div>
-    <h1 class="page-heading">Projects</h1>
-
-    <p>Here are some projects I've been working on...</p>
+    <h2 class="page-heading">Projects</h2>
 
     <ul class="list">
-      <li><a href="https://cyberbits.eu/">Cyberbits</a> &ndash; Software mirror, PGP server, NTP server and more</li>
-      <li><a href="https://github.com/infertux/growatt_exporter">Growatt Prometheus Exporter</a> &ndash; Grafana exporter for solar inverters</li>
-      <li><a href="https://github.com/infertux/chef-sanity">Sanity Cookbook</a> &ndash; Chef cookbook to make machines saner</li>
-      <li><a href="https://github.com/infertux/bashcov">Bashcov</a> &ndash; Code coverage tool for Bash</li>
-      <li><a href="https://github.com/buckybox/">Bucky Box</a> &ndash; Software for local food enterprises</li>
-      <li><a href="https://infertux.github.io/lifechart/">Lifechart</a> &ndash; Visualize your life on a chart</li>
+      <li><a href="https://github.com/infertux/bashcov">Bashcov</a> &ndash; See which parts of your Bash scripts your tests actually run</li>
       <li><a href="/labs/zeyple/">Zeyple</a> &ndash; Automatic PGP encryption for your email server</li>
+      <li><a href="https://cyberbits.dev/">Cyberbits Labs</a> &ndash; My company, with <a href="https://cyberbits.eu/">public infrastructure</a></li>
+      <li><a href="https://github.com/infertux/growatt_exporter">Growatt Prometheus/MQTT Exporter</a> &ndash; Monitor solar inverters</li>
+      <li><a href="https://github.com/infertux/chef-sanity">Sanity Cookbook</a> &ndash; Chef cookbook to make machines saner</li>
+      <li><a href="https://infertux.github.io/lifechart/">Lifechart</a> &ndash; Visualize your life on a chart</li>
       <li><a href="https://github.com/infertux/ruby-bootstrap">Ruby Bootstrap</a> &ndash; Bash script to install Ruby from source</li>
       <li><a href="https://github.com/infertux/imap_guard">IMAP Guard</a> &ndash; RubyGem to manage emails on IMAP servers</li>
-      <li><a href="https://github.com/infertux/sysechk">Sysechk</a> &ndash; Shell scripts to assess your computer security</li>
-      <li><a href="https://github.com/infertux/chef-bitcoin">Bitcoin Cookbook</a> &ndash; Chef cookbook to deploy a Bitcoin node</li>
       <li><a href="/labs/programmer-competency/">Programmer Competency Test</a> &ndash; Assess your programming skills</li>
     </ul>
   </div>
 
   <div>
-    <h1 class="page-heading">Latest Posts</h1>
+    <h2 class="page-heading">Writing</h2>
 
     <ul class="list">
-      {% for post in site.posts limit:8 %}
+      {% for post in site.posts limit:9 %}
         <li>
-          <span class="post-meta">{{ post.date | date: "%F" }}</span>
           <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title | escape }}</a>
         </li>
       {% endfor %}
     </ul>
 
-    <small><a href="/posts/">See All</a></small>
+    <small><a href="/posts/">All posts</a></small>
   </div>
 </div>
 
