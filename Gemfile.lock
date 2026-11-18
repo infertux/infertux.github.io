@@ -2,7 +2,7 @@ GEM
   remote: https://rubygems.org/
   specs:
     Ascii85 (2.0.1)
-    addressable (2.9.0)
+    addressable (2.9.2)
       public_suffix (>= 2.0.2, < 8.0)
     afm (1.0.1)
     async (2.46.0)
@@ -18,11 +18,11 @@ GEM
       fiber-annotation
       fiber-local (~> 1.1)
       json
-    csv (3.3.6)
+    csv (3.3.7)
     em-websocket (0.5.3)
       eventmachine (>= 0.12.9)
       http_parser.rb (~> 0)
-    ethon (0.18.0)
+    ethon (0.19.2)
       ffi (>= 1.15.0)
       logger
     eventmachine (1.2.7)
@@ -32,7 +32,7 @@ GEM
       fiber-storage
     fiber-storage (1.0.1)
     forwardable-extended (2.6.0)
-    hashery (2.1.2)
+    hashery (2.2.2)
     html-proofer (5.2.3)
       addressable (~> 2.3)
       async (~> 2.1)
@@ -67,7 +67,7 @@ GEM
     jekyll-watch (2.2.1)
       listen (~> 3.0)
     json (3.1.0)
-    kramdown (2.5.2)
+    kramdown (2.6.1)
       rexml (>= 3.4.4)
     kramdown-parser-gfm (1.1.0)
       kramdown (~> 2.0)
@@ -78,7 +78,7 @@ GEM
       rb-inotify (~> 0.9, >= 0.9.10)
     logger (1.7.0)
     mercenary (0.3.6)
-    nokogiri (1.19.4-x86_64-linux-gnu)
+    nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
@@ -103,8 +103,8 @@ GEM
       rb-inotify (~> 0.9, >= 0.9.7)
     ttfunk (1.8.0)
       bigdecimal (~> 3.1)
-    typhoeus (1.6.0)
-      ethon (>= 0.18.0)
+    typhoeus (1.7.1)
+      ethon (>= 0.19.1, < 0.20.0)
     webrick (1.9.2)
     yell (2.2.2)
     zeitwerk (2.8.3)
